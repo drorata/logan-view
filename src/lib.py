@@ -202,7 +202,11 @@ def scatter(name, meshes, pos, rotz=None, scale=1., idx=None, euler=None):
     o = obj(me, name)
     m = o.modifiers.new('s', 'NODES')
     m.node_group = _scatter_tree()
-    m[[i for i in m.node_group.interface.items_tree if i.name == 'Set'][0].identifier] = col
+    key = [i for i in m.node_group.interface.items_tree if i.name == 'Set'][0].identifier
+    if hasattr(m, 'properties'):                   # newer Blender (seen in 5.3): modifier inputs are real properties
+        getattr(m.properties.inputs, key).value = col
+    else:
+        m[key] = col
     return o
 
 
