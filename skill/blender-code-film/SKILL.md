@@ -65,7 +65,7 @@ Judge every storyboard against these and write down the answers honestly before 
 
 ## Honesty
 
-State what was checked and what was not. You cannot hear the sound: say that levels were measured and ask them to listen. "Code only" means no assets and no generative media; it does not mean no engine. Blender is doing the light, and the film's credits should say so. Do not copy code from repositories without a licence, and keep the notices of those that have one: the template includes parts of Squirrel View by Daniel Zambrini (MIT, see `template/LICENSE`).
+State what was checked and what was not. You cannot hear the sound: say that levels were measured and ask them to listen. "Code only" means no assets and no generative media; it does not mean no engine. Blender is doing the light, and the film's credits should say so. Do not copy code from repositories without a licence, and keep the notices of those that have one: the template includes parts of Squirrel View by Daniel Zambrini (MIT, see `template/THIRD_PARTY_NOTICES.md`).
 
 ## Credit
 

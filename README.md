@@ -111,7 +111,7 @@ It will not give you this from a single prompt. The first version of Logan had t
 
 ## Credits
 
-- **[Daniel Zambrini](https://github.com/Zambrini)**, whose [Squirrel View](https://github.com/Zambrini/squirrel-view-opus-5-6) is the reason this exists. The approach comes from his film: a first-person animal, a baked performance, layers finished outside Blender, sound computed from the same track. Several helper functions in `lib.py`, `logan.py`, `lut.py`, `flight.py` and `grade.py` are adapted from his code, which is under the MIT License.
+- **[Daniel Zambrini](https://github.com/Zambrini)**, whose [Squirrel View](https://github.com/Zambrini/squirrel-view-opus-5-6) is the reason this exists. The approach comes from his film: a first-person animal, a baked performance, layers finished outside Blender, sound computed from the same track. Several helper functions in `lib.py`, `logan.py`, `lut.py`, `flight.py` and `grade.py` are adapted from his code, which is under the MIT License ([notice](THIRD_PARTY_NOTICES.md)).
 - **[Blender](https://www.blender.org/)** and Cycles, which do the light.
 - **NumPy, SciPy, Numba, OpenCV, OpenEXR, Pillow** and **ffmpeg**.
 
